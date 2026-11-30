@@ -1,0 +1,6 @@
+{
+  "name": "Pin Studio",
+  "description": "Aplikasi editor dan tata letak cetak pin peniti (button pin) di kertas A4 dengan unggah desain, teks melengkung, pratinjau pin 3D, ekspor PNG, dan cetak langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
